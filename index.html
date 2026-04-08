@@ -132,11 +132,15 @@
         </div>
 
         <!-- ① 오늘의 챌린지 버튼 — 크기 작고 색상 약하게 -->
-        <div class="mt-3">
+        <div class="mt-3 flex gap-2">
             <button id="daily-btn"
-              class="w-full text-sm text-gray-400 hover:text-indigo-600 border border-gray-200 hover:border-indigo-300 bg-white/60 hover:bg-indigo-50/50 font-medium py-2 px-4 rounded-xl transition-all flex items-center justify-center gap-1.5">
+              class="flex-1 text-sm text-gray-400 hover:text-indigo-600 border border-gray-200 hover:border-indigo-300 bg-white/60 hover:bg-indigo-50/50 font-medium py-2 px-4 rounded-xl transition-all flex items-center justify-center gap-1.5">
                 📅 오늘의 챌린지
             </button>
+            <a href="articles.html"
+              class="flex-1 text-sm text-indigo-400 hover:text-indigo-600 border border-indigo-100 hover:border-indigo-300 bg-indigo-50/30 hover:bg-indigo-50/50 font-medium py-2 px-4 rounded-xl transition-all flex items-center justify-center gap-1.5">
+                📚 학습 센터
+            </a>
         </div>
 
         <div class="mt-6 pt-6 border-t border-gray-100/50">
@@ -236,9 +240,11 @@
         <div class="text-[10px] text-gray-400 space-y-2 uppercase tracking-tighter">
             <p>&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" class="hover:text-indigo-500 transition-colors">OpenStreetMap</a> & <a href="https://carto.com/attributions" target="_blank" class="hover:text-indigo-500 transition-colors">CARTO</a> Contributors</p>
             <p>Data: <a href="https://github.com/southkorea/southkorea-maps" target="_blank" class="hover:text-indigo-500 transition-colors">southkorea-maps 2024</a></p>
-            <div class="pt-4 flex justify-center gap-4 font-bold text-gray-500">
+            <div class="pt-4 flex flex-wrap justify-center gap-x-6 gap-y-2 font-bold text-gray-500">
+                <a href="about.html" class="hover:text-indigo-600">About Us</a>
+                <a href="articles.html" class="hover:text-indigo-600">Learning Center</a>
+                <a href="contact.html" class="hover:text-indigo-600">Contact Us</a>
                 <a href="privacy.html" class="hover:text-indigo-600">Privacy Policy</a>
-                <a href="/cdn-cgi/l/email-protection#472428293326243307223f262a372b226924282a" class="hover:text-indigo-600">Contact Us</a>
             </div>
             <p id="map-error-info" class="text-rose-500 mt-2 lowercase font-normal h-4"></p>
         </div>

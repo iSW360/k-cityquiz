@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>지리 학습 센터 - 대한민국 도시 퀴즈 | K-CityQuiz</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="대한민국과 세계의 지리를 더 깊이 있게 배워보세요. 행정구역, 인구, 역사 등 흥미로운 지리 이야기를 제공합니다.">
+</head>
+<body class="flex flex-col items-center min-h-screen p-4 sm:p-8 selection:bg-indigo-200">
+    <header class="w-full max-w-4xl mb-12 text-center">
+        <a href="index.html" class="inline-flex items-center text-indigo-500 hover:text-indigo-700 font-bold mb-6 transition-colors">
+            <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+            메인으로 돌아가기
+        </a>
+        <h1 class="text-4xl font-extrabold tracking-tight mb-2">
+            <span class="text-gradient">지리 학습 센터</span>
+        </h1>
+        <p class="text-gray-500 font-medium">퀴즈로 풀고, 기사로 배우는 대한민국 지리</p>
+    </header>
+
+    <main class="w-full max-w-5xl">
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- 기사 1 -->
+            <article class="glass-card overflow-hidden flex flex-col hover:translate-y-[-4px] transition-transform duration-300">
+                <div class="h-48 bg-gradient-to-br from-blue-400 to-indigo-600 relative flex items-center justify-center">
+                    <span class="text-6xl">🇰🇷</span>
+                    <div class="absolute bottom-4 left-4 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-white text-xs font-bold border border-white/30">Administrative Divisions</div>
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                    <h2 class="text-xl font-bold text-gray-800 mb-3 leading-tight">대한민국 행정구역 체계 이해하기: 도, 시, 군, 구의 차이</h2>
+                    <p class="text-gray-500 text-sm mb-6 flex-grow">
+                        특별공급, 광역시, 자치시 등 복잡하게 느껴지는 우리나라의 행정구역 체계를 알기 쉽게 정리해 드립니다. 퀴즈 풀기 전 필수 코스!
+                    </p>
+                    <a href="article_korea.html" class="inline-flex items-center text-indigo-600 font-bold hover:underline decoration-2 underline-offset-4">
+                        기사 읽기
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- 기사 2 -->
+            <article class="glass-card overflow-hidden flex flex-col hover:translate-y-[-4px] transition-transform duration-300">
+                <div class="h-48 bg-gradient-to-br from-purple-400 to-pink-600 relative flex items-center justify-center">
+                    <span class="text-6xl">🏙️</span>
+                    <div class="absolute bottom-4 left-4 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-white text-xs font-bold border border-white/30">Seoul Districts</div>
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                    <h2 class="text-xl font-bold text-gray-800 mb-3 leading-tight">서울 25개 자치구 탐방: 각 구의 이름에 담긴 역사와 특징</h2>
+                    <p class="text-gray-500 text-sm mb-6 flex-grow">
+                        강남, 종로, 마포... 익숙한 이름 뒤에 숨겨진 재미있는 역사적 사실과 각 구를 상징하는 랜드마크를 소개합니다.
+                    </p>
+                    <a href="article_seoul.html" class="inline-flex items-center text-purple-600 font-bold hover:underline decoration-2 underline-offset-4">
+                        기사 읽기
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- 기사 3 -->
+            <article class="glass-card overflow-hidden flex flex-col hover:translate-y-[-4px] transition-transform duration-300">
+                <div class="h-48 bg-gradient-to-br from-red-400 to-orange-500 relative flex items-center justify-center">
+                    <span class="text-6xl">🇺🇸</span>
+                    <div class="absolute bottom-4 left-4 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-white text-xs font-bold border border-white/30">US Geography</div>
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                    <h2 class="text-xl font-bold text-gray-800 mb-3 leading-tight">미국 50개 주(State) 상식: 가장 큰 주와 가장 작은 주는?</h2>
+                    <p class="text-gray-500 text-sm mb-6 flex-grow">
+                        알래스카부터 하와이까지, 미국 대륙의 광활한 지리적 다양성을 숫자로 확인해보세요. 미국 주 퀴즈의 정답률을 높여주는 핵심 팁!
+                    </p>
+                    <a href="article_us_states.html" class="inline-flex items-center text-red-600 font-bold hover:underline decoration-2 underline-offset-4">
+                        기사 읽기
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- 기사 4 -->
+            <article class="glass-card overflow-hidden flex flex-col hover:translate-y-[-4px] transition-transform duration-300">
+                <div class="h-48 bg-gradient-to-br from-emerald-400 to-teal-600 relative flex items-center justify-center">
+                    <span class="text-6xl">🧠</span>
+                    <div class="absolute bottom-4 left-4 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-white text-xs font-bold border border-white/30">Learning Tips</div>
+                </div>
+                <div class="p-6 flex-grow flex flex-col">
+                    <h2 class="text-xl font-bold text-gray-800 mb-3 leading-tight">지도 퀴즈로 지리 마스터하기: 효과적인 암기 비법 5가지</h2>
+                    <p class="text-gray-500 text-sm mb-6 flex-grow">
+                        단순 암기는 금방 잊혀집니다. 공간 인지 능력을 활용해 지리 정보를 장기 기억으로 전환하는 뇌 과학적 학습법을 공개합니다.
+                    </p>
+                    <a href="article_learning_guide.html" class="inline-flex items-center text-emerald-600 font-bold hover:underline decoration-2 underline-offset-4">
+                        기사 읽기
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="w-full max-w-4xl text-center pb-10 mt-20 border-t border-gray-100 pt-10">
+        <p class="text-xs text-gray-400">&copy; 2026 K-CityQuiz & SHOP ELENA. All rights reserved.</p>
+    </footer>
+</body>
+</html>
